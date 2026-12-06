@@ -106,7 +106,7 @@ const english =
         "section-projects-title": "My main projects",
     }
 
-document.getElementById('spanish-button').addEventListener('click', (e) => {
+/*document.getElementById('spanish-button').addEventListener('click', (e) => {
     if (!document.getElementById("english-flag").classList.contains('d-none')) {
         document.getElementById("english-flag").classList.add('d-none')
     }
@@ -126,7 +126,7 @@ document.getElementById('english-button').addEventListener('click', (e) => {
         console.log(`${key}`)
         document.getElementById(key).innerHTML = english[key]
     }
-})
+})/*
 
 /* /Language/ */
 
